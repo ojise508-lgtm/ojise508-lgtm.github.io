@@ -1,0 +1,6 @@
+:HL["/_next/static/css/6bea93228e70f282.css","style"]
+:HL["/_next/static/css/6629eeeac2aab05e.css","style"]
+:HL["/contact/%E5%BC%A0%E6%AC%A3%E6%82%A6%E7%AE%80%E5%8E%86.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"resume","h":96,"c":"$Q2"}]]
+0:{"b":"xeNDIL_YPatjTVXlx5INg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:I[21,[],""]
+3:I[7441,[],""]
+9:I[5112,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[5112,[],"$c"]
+f:"MetadataBoundary"
+10:I[5112,[],"$f"]
+12:I[5095,[],"default",1]
+:HL["/_next/static/css/6bea93228e70f282.css","style"]
+:HL["/_next/static/css/6629eeeac2aab05e.css","style"]
+5:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6629eeeac2aab05e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"slug","t":"d","k":"illustration-ip-series","s":["category"]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+4:[["children",{"s":"works","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","works","illustration-ip-series",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6bea93228e70f282.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"xeNDIL_YPatjTVXlx5INg"}
+13:"static/chunks/56-a666628450e43348.js"
+14:"static/chunks/926-b525f0231014b4c1.js"
+15:"static/chunks/316-1b0996313fb1ba46.js"
+16:"static/chunks/app/works/%5Bslug%5D/page-e1aa13ab9f55a053.js"
+17:I[3846,["56","$13","926","$14","316","$15","553","$16"],"Navigation"]
+18:I[5155,["56","$13","926","$14","316","$15","553","$16"],"AssetPreview"]
+19:I[8056,["56","$13","926","$14","316","$15","553","$16"],""]
+1a:I[5155,["56","$13","926","$14","316","$15","553","$16"],"AssetImage"]
+5:C
+8:[["$","$L17",null,{}],["$","$L18",null,{"media":[],"children":["$","main",null,{"className":"mx-auto w-full max-w-6xl px-4 pb-16 pt-28 sm:px-6","children":[["$","$L19",null,{"href":"/works/category/illustration","className":"inline-flex min-h-11 items-center gap-2 rounded-full border border-white/70 bg-white/55 px-3.5 py-1.5 text-base font-semibold text-brand-slateViolet","children":[["$","svg",null,{"aria-hidden":"true","className":"size-6 shrink-0","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m15 19-7-7 7-7"}]}],"返回","手绘与建模"]}],["$","h1",null,{"className":"mb-6 mt-4 font-display text-3xl font-bold tracking-tight sm:text-4xl","children":"IP 形象衍生系列"}],"",["$","$L1a",null,{"media":{"src":"/works/illustration/ip-series.webp","alt":"八个角色分两排排列的 IP 形象衍生组合图"},"className":"mx-auto block h-auto max-w-full rounded-2xl"}]]}]}]]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1b:I[2881,[],"IconMark"]
+b:null
+11:[["$","title","0",{"children":"Nayara Portfolio"}],["$","meta","1",{"name":"description","content":"NAYARA · AIGC 综合视觉创意师 · 4 年视觉设计与创意实践"}],["$","link","2",{"rel":"icon","href":"/icon.png?29de7f964316fbff","type":"image/png","sizes":"64x64"}],["$","$L1b","3",{}]]
