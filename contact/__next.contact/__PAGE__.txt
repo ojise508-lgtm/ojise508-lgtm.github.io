@@ -1,28 +1,28 @@
 1:"$Sreact.fragment"
-2:I[21,[],""]
-3:I[7441,[],""]
-a:"static/chunks/56-a666628450e43348.js"
-b:"static/chunks/926-b525f0231014b4c1.js"
-c:"static/chunks/316-1b0996313fb1ba46.js"
-d:"static/chunks/app/contact/page-e61ddbf50553207a.js"
-e:I[3846,["56","$a","926","$b","316","$c","977","$d"],"Navigation"]
-f:I[147,["56","$a","926","$b","316","$c","977","$d"],"ContactContent"]
-10:I[8056,["56","$a","926","$b","316","$c","977","$d"],""]
-11:I[5112,[],"OutletBoundary"]
+2:I[2962,[],""]
+3:I[5600,[],""]
+a:"static/chunks/591-98735f38cf86bbe6.js"
+b:"static/chunks/917-c05b3267eff41634.js"
+c:"static/chunks/906-a751f5d5e43cd2c4.js"
+d:"static/chunks/app/contact/page-8923283be38df5ae.js"
+e:I[4396,["591","$a","917","$b","906","$c","977","$d"],"Navigation"]
+f:I[1225,["591","$a","917","$b","906","$c","977","$d"],"ContactContent"]
+10:I[3591,["591","$a","917","$b","906","$c","977","$d"],""]
+11:I[2587,[],"OutletBoundary"]
 12:"$Sreact.suspense"
 15:"ViewportBoundary"
-16:I[5112,[],"$15"]
+16:I[2587,[],"$15"]
 17:"MetadataBoundary"
-18:I[5112,[],"$17"]
-19:I[2881,[],"IconMark"]
-:HL["/_next/static/css/6bea93228e70f282.css","style"]
+18:I[2587,[],"$17"]
+19:I[242,[],"IconMark"]
+:HL["/_next/static/css/fb65952934bb9139.css","style"]
 :HL["/_next/static/css/6629eeeac2aab05e.css","style"]
 5:X
 8:X
 8:C
 9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Le",null,{}],["$","main",null,{"className":"relative mx-auto min-h-screen w-full max-w-[1280px] px-4 pb-20 pt-28 sm:px-6","children":[["$","div",null,{"className":"pointer-events-none absolute -left-40 -top-32 -z-10 size-[680px] rounded-full bg-gradient-to-tr from-[#e9def5]/60 via-[#ffd9e4]/40 to-transparent blur-3xl"}],["$","div",null,{"className":"pointer-events-none absolute -right-32 top-1/4 -z-10 size-[620px] rounded-full bg-gradient-to-bl from-[#e1e0ff]/60 via-[#efe4fb]/50 to-[#ffd9e4]/30 blur-3xl"}],["$","$Lf",null,{}]]}],["$","footer",null,{"className":"mx-auto w-full max-w-[1320px] px-6 py-10","children":["$","div",null,{"className":"flex flex-col items-center justify-between gap-3 border-t border-brand-slateViolet/15 pt-6 sm:flex-row","children":[["$","div",null,{"className":"flex flex-col items-center gap-1 sm:flex-row sm:gap-2","children":[["$","span",null,{"className":"font-display text-xl font-bold tracking-tight","children":["NAYARA",["$","span",null,{"className":"text-[#6b38d4]","children":"."}]]}],["$","span",null,{"className":"text-xs text-brand-slateViolet","children":"© 2025 NAYARA. Spatial Liquid Glass Portfolio. All rights reserved."}]]}],["$","div",null,{"className":"flex items-center gap-4 text-xs text-brand-slateViolet","children":[["$","$L10",null,{"href":"/","className":"transition hover:text-brand-deep","children":"首页"}],["$","$L10",null,{"href":"/about","className":"transition hover:text-brand-deep","children":"关于我"}],["$","$L10",null,{"href":"/#coverflow","className":"transition hover:text-brand-deep","children":"作品展厅"}],["$","$L10",null,{"href":"/contact","className":"transition hover:text-brand-deep","children":"联系我"}]]}]]}]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6629eeeac2aab05e.css","precedence":"next"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$5"}}]]
 6:[["children",{"s":"contact","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6bea93228e70f282.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nayara Portfolio"}],["$","meta","1",{"name":"description","content":"NAYARA · AIGC 综合视觉创意师 · 4 年视觉设计与创意实践"}],["$","link","2",{"rel":"icon","href":"/icon.png?29de7f964316fbff","type":"image/png","sizes":"64x64"}],["$","$L19","3",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$5"}},"a":"$@1b","u":"$@1c","b":"xeNDIL_YPatjTVXlx5INg"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/fb65952934bb9139.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nayara Portfolio"}],["$","meta","1",{"name":"description","content":"NAYARA · AIGC 综合视觉创意师 · 4 年视觉设计与创意实践"}],["$","link","2",{"rel":"icon","href":"/icon.png?29de7f964316fbff","type":"image/png","sizes":"64x64"}],["$","$L19","3",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$5"}},"a":"$@1b","u":"$@1c","b":"3agEInSGtBN4e0kTbzosw"}
 13:null
 5:300
 1c:true
