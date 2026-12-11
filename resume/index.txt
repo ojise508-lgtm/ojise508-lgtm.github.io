@@ -1,27 +1,28 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/09mu8ufnd0g1q.js"
-3:I[82459,["$2"],"default"]
-4:I[9164,["$2"],"default"]
-8:"/_next/static/chunks/43jf_m-l57qp6.js"
-9:"/_next/static/chunks/1pzx_d01_kon-.js"
-a:I[66250,["$2","$8","$9"],"Navigation"]
-b:I[49716,["$2","$8","$9"],"BackButton"]
-c:I[34483,["$2"],"OutletBoundary"]
-d:"$Sreact.suspense"
-f:"ViewportBoundary"
-10:I[34483,["$2"],"$f"]
-12:"MetadataBoundary"
-13:I[34483,["$2"],"$12"]
-15:I[49159,["$2"],"default",1]
-:HL["/_next/static/chunks/01an13rt1mxi5.css","style"]
-:HL["/_next/static/chunks/20036z1cy2y82.css","style"]
+2:I[21,[],""]
+3:I[7441,[],""]
+7:"static/chunks/56-a666628450e43348.js"
+8:"static/chunks/105-604e2f3aad164aa9.js"
+9:"static/chunks/316-f3183ebc30eed001.js"
+a:"static/chunks/app/resume/page-1dac6b8a5e6bd9f4.js"
+b:I[3846,["56","$7","105","$8","316","$9","736","$a"],"Navigation"]
+c:I[6394,["56","$7","105","$8","316","$9","736","$a"],"BackButton"]
+d:I[5112,[],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[5112,[],"$10"]
+13:"MetadataBoundary"
+14:I[5112,[],"$13"]
+16:I[5095,[],"default",1]
+:HL["/_next/static/css/f4c0d3ce3918f52e.css","style"]
+:HL["/_next/static/css/6629eeeac2aab05e.css","style"]
 :HL["/contact/%E5%BC%A0%E6%AC%A3%E6%82%A6%E7%AE%80%E5%8E%86.png","image"]
-6:X
-7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$La",null,{}],["$","main",null,{"className":"mx-auto w-full max-w-4xl px-4 pb-16 pt-28 sm:px-6","children":[["$","h1",null,{"className":"sr-only","children":"张欣悦简历"}],["$","div",null,{"className":"mb-5 flex flex-wrap items-center justify-between gap-3","children":[["$","$Lb",null,{}],["$","a",null,{"href":"/contact/%E5%BC%A0%E6%AC%A3%E6%82%A6%E7%AE%80%E5%8E%86.png","download":true,"className":"btn-liquid-dark inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold","children":[["$","svg",null,{"aria-hidden":"true","className":"size-4","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"}]}],"下载原图"]}]]}],["$","img",null,{"src":"/contact/%E5%BC%A0%E6%AC%A3%E6%82%A6%E7%AE%80%E5%8E%86.png","alt":"张欣悦的个人求职简历","className":"block h-auto w-full rounded-2xl border border-white/80 bg-white shadow-lg"}]]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/20036z1cy2y82.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/43jf_m-l57qp6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1pzx_d01_kon-.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
-5:[["children",{"s":"resume","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","resume",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01an13rt1mxi5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/09mu8ufnd0g1q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01an13rt1mxi5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2J48lRRrL66x280lJzS3a"}
-6:C
-11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-16:I[93672,["$2"],"IconMark"]
-e:null
-14:[["$","title","0",{"children":"张欣悦简历 | Nayara Portfolio"}],["$","meta","1",{"name":"description","content":"NAYARA · AIGC 综合视觉创意师 · 4 年视觉设计与创意实践"}],["$","link","2",{"rel":"icon","href":"/icon.png?icon.1awtk5n7ox9x6.png","sizes":"64x64","type":"image/png"}],["$","$L16","3",{}]]
+5:X
+6:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$Lb",null,{}],["$","main",null,{"className":"mx-auto w-full max-w-4xl px-4 pb-16 pt-28 sm:px-6","children":[["$","h1",null,{"className":"sr-only","children":"张欣悦简历"}],["$","div",null,{"className":"mb-5 flex flex-wrap items-center justify-between gap-3","children":[["$","$Lc",null,{}],["$","a",null,{"href":"/contact/%E5%BC%A0%E6%AC%A3%E6%82%A6%E7%AE%80%E5%8E%86.png","download":true,"className":"btn-liquid-dark inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold","children":[["$","svg",null,{"aria-hidden":"true","className":"size-4","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"}]}],"下载原图"]}]]}],["$","img",null,{"src":"/contact/%E5%BC%A0%E6%AC%A3%E6%82%A6%E7%AE%80%E5%8E%86.png","alt":"张欣悦的个人求职简历","className":"block h-auto w-full rounded-2xl border border-white/80 bg-white shadow-lg"}]]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6629eeeac2aab05e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+4:[["children",{"s":"resume","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","resume",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f4c0d3ce3918f52e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"eyo-NpNh1ZqvZab-im8zo"}
+5:C
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:I[2881,[],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"张欣悦简历 | Nayara Portfolio"}],["$","meta","1",{"name":"description","content":"NAYARA · AIGC 综合视觉创意师 · 4 年视觉设计与创意实践"}],["$","link","2",{"rel":"icon","href":"/icon.png?29de7f964316fbff","type":"image/png","sizes":"64x64"}],["$","$L17","3",{}]]

@@ -1,29 +1,30 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/09mu8ufnd0g1q.js"
-3:I[82459,["$2"],"default"]
-4:I[9164,["$2"],"default"]
-b:I[34483,["$2"],"OutletBoundary"]
-c:"$Sreact.suspense"
-e:"ViewportBoundary"
-f:I[34483,["$2"],"$e"]
-11:"MetadataBoundary"
-12:I[34483,["$2"],"$11"]
-14:I[49159,["$2"],"default",1]
-:HL["/_next/static/chunks/01an13rt1mxi5.css","style"]
-:HL["/_next/static/chunks/20036z1cy2y82.css","style"]
-6:X
-9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/20036z1cy2y82.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0510vbgyg51_m.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1pzx_d01_kon-.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
-8:[["children",{"s":{"n":"category","t":"d","k":"ai-exploration","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q9"}]]
-7:[["children",{"s":"category","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q8"}]]
-5:[["children",{"s":"works","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","works","category","ai-exploration",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01an13rt1mxi5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/09mu8ufnd0g1q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/01an13rt1mxi5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2J48lRRrL66x280lJzS3a"}
-15:"/_next/static/chunks/0510vbgyg51_m.js"
-16:"/_next/static/chunks/1pzx_d01_kon-.js"
-17:I[66250,["$2","$15","$16"],"Navigation"]
-18:I[81810,["$2","$15","$16"],"CategoryView"]
-6:C
-a:[["$","$L17",null,{}],["$","$L18",null,{"slug":"ai-exploration","name":"应用设计与开发","index":2,"works":[{"slug":"app-posecam","title":"照着拍 PoseCam","category":"ai-exploration","template":"visual","order":1,"cover":{"src":"/works/posecam-cover.webp","alt":"照着拍 PoseCam 的应用图标与姿势参考照片"},"cardCover":{"src":"/works/posecam-website-cover.png","alt":"照着拍 PoseCam 官网主视觉，蓝紫色云景中的手机展示姿势参考界面"},"summary":"把参考姿势半透明叠加到镜头画面上，配合倒计时连拍。","externalUrl":"https://edyion-1991.github.io/posecam-website/"}]}]]
-10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-19:I[93672,["$2"],"IconMark"]
-d:null
-13:[["$","title","0",{"children":"Nayara Portfolio"}],["$","meta","1",{"name":"description","content":"NAYARA · AIGC 综合视觉创意师 · 4 年视觉设计与创意实践"}],["$","link","2",{"rel":"icon","href":"/icon.png?icon.1awtk5n7ox9x6.png","sizes":"64x64","type":"image/png"}],["$","$L19","3",{}]]
+2:I[21,[],""]
+3:I[7441,[],""]
+a:I[5112,[],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[5112,[],"$d"]
+10:"MetadataBoundary"
+11:I[5112,[],"$10"]
+13:I[5095,[],"default",1]
+:HL["/_next/static/css/f4c0d3ce3918f52e.css","style"]
+:HL["/_next/static/css/6629eeeac2aab05e.css","style"]
+5:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6629eeeac2aab05e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":{"n":"category","t":"d","k":"ai-exploration","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q8"}]]
+6:[["children",{"s":"category","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+4:[["children",{"s":"works","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","works","category","ai-exploration",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f4c0d3ce3918f52e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"eyo-NpNh1ZqvZab-im8zo"}
+14:"static/chunks/56-a666628450e43348.js"
+15:"static/chunks/105-604e2f3aad164aa9.js"
+16:"static/chunks/316-f3183ebc30eed001.js"
+17:"static/chunks/app/works/category/%5Bcategory%5D/page-24bdaf572a147684.js"
+18:I[3846,["56","$14","105","$15","316","$16","721","$17"],"Navigation"]
+19:I[4106,["56","$14","105","$15","316","$16","721","$17"],"CategoryView"]
+5:C
+9:[["$","$L18",null,{}],["$","$L19",null,{"slug":"ai-exploration","name":"应用设计与开发","index":2,"works":[{"slug":"app-posecam","title":"照着拍 PoseCam","category":"ai-exploration","template":"visual","order":1,"cover":{"src":"/works/posecam-cover.webp","alt":"照着拍 PoseCam 的应用图标与姿势参考照片"},"cardCover":{"src":"/works/posecam-website-cover.png","alt":"照着拍 PoseCam 官网主视觉，蓝紫色云景中的手机展示姿势参考界面"},"summary":"把参考姿势半透明叠加到镜头画面上，配合倒计时连拍。","externalUrl":"https://edyion-1991.github.io/posecam-website/"}]}]]
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1a:I[2881,[],"IconMark"]
+c:null
+12:[["$","title","0",{"children":"Nayara Portfolio"}],["$","meta","1",{"name":"description","content":"NAYARA · AIGC 综合视觉创意师 · 4 年视觉设计与创意实践"}],["$","link","2",{"rel":"icon","href":"/icon.png?29de7f964316fbff","type":"image/png","sizes":"64x64"}],["$","$L1a","3",{}]]
