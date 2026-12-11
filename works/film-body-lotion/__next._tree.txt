@@ -1,6 +1,6 @@
-:HL["/_next/static/css/f4c0d3ce3918f52e.css","style"]
-:HL["/_next/static/css/6629eeeac2aab05e.css","style"]
+:HL["/_next/static/chunks/01an13rt1mxi5.css","style"]
+:HL["/_next/static/chunks/20036z1cy2y82.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"film-body-lotion","s":["category"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"works","h":96,"c":"$Q2"}]]
-0:{"b":"tqM_LvsVtjYUvZcnA5GVZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2J48lRRrL66x280lJzS3a","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
