@@ -1,0 +1,617 @@
+1:"$Sreact.fragment"
+2:I[21,[],""]
+3:I[7441,[],""]
+9:I[5112,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[5112,[],"$c"]
+f:"MetadataBoundary"
+10:I[5112,[],"$f"]
+12:I[5095,[],"default",1]
+:HL["/_next/static/css/f4c0d3ce3918f52e.css","style"]
+:HL["/_next/static/css/6629eeeac2aab05e.css","style"]
+5:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6629eeeac2aab05e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"slug","t":"d","k":"drama-village-godmother","s":["category"]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+4:[["children",{"s":"works","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","works","drama-village-godmother",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f4c0d3ce3918f52e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"tqM_LvsVtjYUvZcnA5GVZ"}
+13:"static/chunks/56-a666628450e43348.js"
+14:"static/chunks/284-450db45173d79f6c.js"
+15:"static/chunks/316-29a2a51c4a9d2012.js"
+16:"static/chunks/app/works/%5Bslug%5D/page-c60cdec79933bf7e.js"
+17:I[3846,["56","$13","284","$14","316","$15","553","$16"],"Navigation"]
+18:I[5155,["56","$13","284","$14","316","$15","553","$16"],"AssetPreview"]
+5:C
+8:[["$","$L17",null,{}],["$","$L18",null,{"media":[{"src":"/works/ai-drama/village-godmother/cover.webp","alt":"《乡下丫头变黑帮教母》主视觉：Ruby、女儿、金毛幼犬与 Leon 站在豪宅大厅，左侧为金色剧名","presentation":"poster"},{"src":"/works/ai-drama/village-godmother/characters-01.webp","alt":"Ruby Bowman · 农场格纹工装 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-02.webp","alt":"Ruby Bowman · 米色衬衫背带裤 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-03.webp","alt":"Ruby Bowman · 长袖女佣制服 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-04.webp","alt":"Ruby Bowman · 长袖女佣制服破损版 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-05.webp","alt":"Leon Grove · 黑西装长大衣 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-06.webp","alt":"Lulu · 深灰格纹背心裙 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-07.webp","alt":"农场工人 · 蓝灰背带工装 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-08.webp","alt":"卡车司机 · 牛仔帽工装 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-09.webp","alt":"Ruby 的前男友 · 深蓝牛仔工装 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-10.webp","alt":"Ruby 的母亲 · 蓝裙围裙 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-11.webp","alt":"Ruby 的父亲 · 深色格纹衬衫 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-12.webp","alt":"保镖 · 深色寸头 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-13.webp","alt":"保镖 · 深色偏分短发 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-14.webp","alt":"宴会女客 · 深蓝礼服 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-15.webp","alt":"宴会女客 · 象牙白珠饰礼服 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-16.webp","alt":"宴会女客 · 金色亮片礼服 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-17.webp","alt":"宴会女客 · 香槟色缎面礼服 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-18.webp","alt":"宴会女客 · 金属蓝礼服 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-19.webp","alt":"保镖 · 浅棕短发 · 四宫格"},{"src":"/works/ai-drama/village-godmother/characters-20.webp","alt":"Ruby Bowman · 短袖女佣制服破损版 · 四宫格"},{"src":"/works/ai-drama/village-godmother/scenes-01.webp","alt":"南瓜地与玉米田边牧栏 · 45° 侧视图"},{"src":"/works/ai-drama/village-godmother/scenes-02.webp","alt":"南瓜地与玉米田边牧栏 · 垂直俯视图"},{"src":"/works/ai-drama/village-godmother/scenes-03.webp","alt":"红谷仓与泥泞作业院 · 45° 侧视图"},{"src":"/works/ai-drama/village-godmother/scenes-04.webp","alt":"红谷仓与泥泞作业院 · 垂直俯视图"},{"src":"/works/ai-drama/village-godmother/scenes-05.webp","alt":"老式皮卡驾驶室 · 45° 侧视图"},{"src":"/works/ai-drama/village-godmother/scenes-06.webp","alt":"老式皮卡驾驶室 · 垂直俯视图"},{"src":"/works/ai-drama/village-godmother/scenes-07.webp","alt":"农舍壁炉起居室 · 45° 侧视图"},{"src":"/works/ai-drama/village-godmother/scenes-08.webp","alt":"农舍壁炉起居室 · 垂直俯视图"},{"src":"/works/ai-drama/village-godmother/scenes-09.webp","alt":"农舍门廊与前院 · 45° 侧视图"},{"src":"/works/ai-drama/village-godmother/scenes-10.webp","alt":"农舍门廊与前院 · 垂直俯视图"},{"src":"/works/ai-drama/village-godmother/scenes-11.webp","alt":"城市豪宅挑高大厅与钢琴区 · 45° 侧视图"},{"src":"/works/ai-drama/village-godmother/scenes-12.webp","alt":"城市豪宅挑高大厅与钢琴区 · 垂直俯视图"},{"src":"/works/ai-drama/village-godmother/scenes-13.webp","alt":"城市高层客房与落地窗 · 45° 侧视图"},{"src":"/works/ai-drama/village-godmother/scenes-14.webp","alt":"城市高层客房与落地窗 · 垂直俯视图"},{"src":"/works/ai-drama/village-godmother/props-01.webp","alt":"农场巨型橙南瓜 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-02.webp","alt":"红色农场雨靴 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-03.webp","alt":"深青色木栏板农用皮卡 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-04.webp","alt":"驾驶员浅棕牛仔帽 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-05.webp","alt":"比利手提旧纸箱 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-06.webp","alt":"农舍医院账单 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-07.webp","alt":"农舍旧木矮茶几 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-08.webp","alt":"农舍黑色金属吊灯 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-09.webp","alt":"木柄白棉线拖把 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-10.webp","alt":"黑色三角钢琴 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-11.webp","alt":"黑色金饰钢琴凳 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-12.webp","alt":"深灰织物低背扶手椅 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-13.webp","alt":"深蓝宝石银链项链 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-14.webp","alt":"女佣白色荷叶边围裙 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-15.webp","alt":"幼犬用白色布条绷带 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-16.webp","alt":"棕色复古手提箱 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-17.webp","alt":"视频通话深色智能手机 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-18.webp","alt":"黑色手机夹式立架 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-19.webp","alt":"婚姻协议书 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-20.webp","alt":"浅蓝帽坐姿布偶 · 六宫格"},{"src":"/works/ai-drama/village-godmother/props-21.webp","alt":"女佣银灰色方形胸牌 · 六宫格"}],"children":"$L19"}]]
+1a:I[8056,["56","$13","284","$14","316","$15","553","$16"],""]
+1b:I[5155,["56","$13","284","$14","316","$15","553","$16"],"AssetImage"]
+19:["$","main",null,{"className":"relative mx-auto w-full max-w-[1200px] px-4 pb-20 pt-28 sm:px-6","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-3","children":["$","$L1a",null,{"href":"/works/category/aigc-film","className":"inline-flex min-h-11 items-center gap-2 rounded-full border border-white/70 bg-white/55 px-3.5 py-1.5 text-base font-semibold text-brand-slateViolet backdrop-blur-md transition hover:bg-white/85","children":[["$","svg",null,{"aria-hidden":"true","className":"size-6 shrink-0","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m15 19-7-7 7-7"}]}],"返回","AIGC短片"]}]}],["$","header",null,{"className":"mt-4","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":["$","span",null,{"className":"rounded-full bg-[#e9ddff] px-2.5 py-0.5 text-[11px] font-semibold text-[#23005c]","children":"AIGC短片"}]}],["$","h1",null,{"className":"mt-2 font-display text-4xl font-bold tracking-tight sm:text-5xl","children":"乡下丫头变黑帮教母"}],["$","p",null,{"className":"mt-2 max-w-2xl text-sm leading-relaxed text-brand-slateViolet","children":"海外竖屏 AIGC 短剧，共两集。在阿拉巴马农场长大的 Ruby 天生怪力，进城做女佣后撞进黑帮大厅，被一步步推上「教母」的位置。"}]]}],["$","div",null,{"className":"mt-6 overflow-hidden rounded-3xl border border-white/60 bg-white/40 backdrop-blur-xl","children":["$","div",null,{"className":"relative aspect-video w-full overflow-hidden","children":[["$","$L1b",null,{"media":"$8:1:props:media:0","buttonClassName":"block h-full w-full","className":"h-full w-full object-contain"}],false]}]}],["$","section",null,{"className":"mt-6 rounded-3xl border border-white/60 bg-white/40 p-4 backdrop-blur-xl sm:p-6","aria-labelledby":"project-videos","children":[["$","h2",null,{"id":"project-videos","className":"font-display text-xl font-bold tracking-tight","children":"作品视频"}],["$","div",null,{"className":"mt-4 flex flex-col gap-8","children":[["$","div","0",{"children":[["$","h3",null,{"className":"mb-2.5 font-display text-base font-bold tracking-tight","children":"第 1 集"}],["$","div",null,{"className":"relative aspect-video w-full overflow-hidden rounded-2xl bg-black","children":["$","iframe",null,{"className":"absolute inset-0 h-full w-full","src":"https://player.bilibili.com/player.html?bvid=BV1mfCEzoEHV&page=1&high_quality=1&danmaku=0&autoplay=0","title":"第 1 集","allowFullScreen":true,"allow":"autoplay; fullscreen; picture-in-picture"}]}],["$","a",null,{"href":"https://www.bilibili.com/video/BV1mfCEzoEHV/","aria-label":"观看视频：第 1 集","target":"_blank","rel":"noopener noreferrer","className":"mt-3 inline-flex items-center gap-1.5 text-xs font-medium text-brand-deep/70 transition hover:text-brand-deep","children":["在 B 站观看",["$","svg",null,{"aria-hidden":"true","className":"size-3.5","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M3 12h17m-6-6 6 6-6 6"}]}]]}]]}],["$","div","1",{"children":[["$","h3",null,{"className":"mb-2.5 font-display text-base font-bold tracking-tight","children":"第 2 集"}],["$","div",null,{"className":"relative aspect-video w-full overflow-hidden rounded-2xl bg-black","children":["$","iframe",null,{"className":"absolute inset-0 h-full w-full","src":"https://player.bilibili.com/player.html?bvid=BV11wCJzREXU&page=1&high_quality=1&danmaku=0&autoplay=0","title":"第 2 集","allowFullScreen":true,"allow":"autoplay; fullscreen; picture-in-picture"}]}],["$","a",null,{"href":"https://www.bilibili.com/video/BV11wCJzREXU/","aria-label":"观看视频：第 2 集","target":"_blank","rel":"noopener noreferrer","className":"mt-3 inline-flex items-center gap-1.5 text-xs font-medium text-brand-deep/70 transition hover:text-brand-deep","children":["在 B 站观看",["$","svg",null,{"aria-hidden":"true","className":"size-3.5","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M3 12h17m-6-6 6 6-6 6"}]}]]}]]}]]}]]}],"$L1c","$L1d","$L1e"]}]
+1c:["$","section",null,{"className":"mt-6 flex flex-col gap-4","aria-labelledby":"project-assets","children":[["$","h2",null,{"id":"project-assets","className":"font-display text-xl font-bold tracking-tight","children":"固定资产图"}],[["$","details","characters0",{"className":"group rounded-3xl border border-white/60 bg-white/40 backdrop-blur-xl","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-center justify-between gap-3 rounded-3xl px-4 py-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#6b38d4] sm:px-6 sm:py-5 [&::-webkit-details-marker]:hidden","children":[["$","span",null,{"className":"flex flex-wrap items-baseline gap-x-3 gap-y-1","children":[["$","span",null,{"className":"font-display text-xl font-bold tracking-tight","children":"人物资产"}],"$undefined"]}],["$","svg",null,{"aria-hidden":"true","className":"size-4 shrink-0 rotate-90 text-brand-slateViolet group-open:-rotate-90","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m9 5 7 7-7 7"}]}]]}],["$","div",null,{"className":"mx-4 border-t border-white/50 pb-4 pt-4 sm:mx-6 sm:pb-6","children":[["$","p",null,{"className":"text-sm leading-relaxed text-brand-slateViolet","children":"人物资产 20 组：每组一张四宫格四视图（正面 / 侧面 / 全身正面 / 全身侧面）。"}],"$undefined",["$","div",null,{"className":"mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2","children":[["$","figure","0",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:1","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","1",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:2","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","2",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:3","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","3",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:4","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","4",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:5","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","5",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:6","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","6",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:7","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","7",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:8","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","8",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:9","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}],"$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]]}]]}],"$L2a","$L2b"]]}]
+2c:T4998,《乡下丫头变黑帮教母1》分镜头脚本
+
+第01场｜农场怪力与失控的善意
+镜头 001  |  00:00–00:02  |  2s  |  低机位近景
+画面及动作：晨光中的奶牛与草地，阳光从牲畜身后透出，建立农场环境。
+镜头 002  |  00:02–00:04  |  2s  |  远景·逆光
+画面及动作：Ruby在巨大南瓜旁弯腰，周围小狗与奶牛聚集。
+对白／声音提示：旁白：我叫Ruby Bowman。
+镜头 003  |  00:04–00:06  |  2s  |  全景·正面
+画面及动作：Ruby举起大南瓜，身穿红格衬衫、牛仔背带裤和红靴。
+对白／声音提示：我在阿拉巴马州的农场长大。
+镜头 004  |  00:06–00:08  |  2s  |  极特写
+画面及动作：南瓜底部和裂缝占据画面，突出巨大体积与开裂。
+镜头 005  |  00:08–00:10  |  2s  |  中景·正面
+画面及动作：Ruby双手举着分成两半的南瓜，展示超常力量。
+对白／声音提示：我天生拥有超人的力量。
+镜头 006  |  00:10–00:12  |  2s  |  面部特写
+画面及动作：Ruby抬眼，头顶可见南瓜碎块，表情略显俏皮。
+镜头 007  |  00:12–00:14  |  2s  |  低机位近景
+画面及动作：双腿之间的南瓜被掰开，手部与果肉成为画面重点。
+镜头 008  |  00:14–00:16  |  2s  |  中全景
+画面及动作：Ruby在围栏旁拿南瓜喂奶牛，狗群围绕脚边。
+镜头 009  |  00:16–00:18  |  2s  |  低机位特写
+画面及动作：小狗聚集在红雨靴旁，地上有南瓜碎块。
+镜头 010  |  00:18–00:22  |  4s  |  中近景
+画面及动作：Ruby笑着喂牛，随后举手遮阳望向远方，察觉呼救。
+对白／声音提示：救命！谁来帮帮忙！
+镜头 011  |  00:22–00:24  |  2s  |  高机位远景
+画面及动作：农场道路、红色谷仓、田野与围栏构成空间全貌。
+镜头 012  |  00:24–00:26  |  2s  |  低机位近景
+画面及动作：黑猪正面出现，张嘴向镜头方向运动。
+镜头 013  |  00:26–00:28  |  2s  |  中近景
+画面及动作：穿蓝色工装的男子从谷仓门口呼喊。
+对白／声音提示：我的猪跑了！
+镜头 014  |  00:28–00:30  |  2s  |  中景
+画面及动作：男子在田野边俯身，神情焦急。
+镜头 015  |  00:30–00:34  |  4s  |  低机位近景·运动感
+画面及动作：黑猪沿土路奔跑，尘土扬起；正面镜头强化冲撞感。
+镜头 016  |  00:34–00:36  |  2s  |  极近景
+画面及动作：黑猪鼻口占据画面，呈夸张喜剧效果。
+镜头 017  |  00:36–00:40  |  4s  |  中全景·仰拍
+画面及动作：Ruby单手把黑猪举过头顶，笑着向人示意。
+对白／声音提示：抓到了！
+镜头 018  |  00:40–00:42  |  2s  |  全景·侧面
+画面及动作：Ruby举猪站在田间，力量反差直观。
+对白／声音提示：我最大的优点？
+镜头 019  |  00:42–00:46  |  4s  |  近景正反打
+画面及动作：工装男子瞪大眼睛、张嘴震惊。
+对白／声音提示：我总是乐于助人。
+镜头 020  |  00:46–00:48  |  2s  |  面部特写
+画面及动作：Ruby露出灿烂笑容。
+镜头 021  |  00:48–00:50  |  2s  |  中近景
+画面及动作：男子伸手试图阻止Ruby。
+对白／声音提示：Ruby！等等！别……
+镜头 022  |  00:50–00:52  |  2s  |  俯视近景
+画面及动作：黑猪面向镜头，画面交代其被抛起前后状态。
+镜头 023  |  00:52–00:54  |  2s  |  远景·侧面
+画面及动作：Ruby伸手向上，黑猪飞在二人上方，男子抬头。
+镜头 024  |  00:54–00:56  |  2s  |  仰拍近景
+画面及动作：黑猪腾空，蓝天为背景。
+镜头 025  |  00:56–00:58  |  2s  |  低机位近景
+画面及动作：黑猪压在倒地的工装男子身上，形成闯祸笑点。
+镜头 026  |  00:58–01:00  |  2s  |  中近景
+画面及动作：Ruby双手扶头，面露惊恐与懊悔。
+对白／声音提示：我最大的缺点？
+镜头 027  |  01:00–01:02  |  2s  |  远景
+画面及动作：Ruby向倒地男子靠近，农场全貌作背景。
+对白／声音提示：我有点过于热心。
+镜头 028  |  01:02–01:04  |  2s  |  车轮特写
+画面及动作：货车轮胎陷入泥泞，交代新的麻烦。
+镜头 029  |  01:04–01:06  |  2s  |  车窗中近景
+画面及动作：戴草帽的司机在驾驶室内操作车辆，表情凝重。
+镜头 030  |  01:06–01:08  |  2s  |  过肩中景
+画面及动作：Ruby出现在车窗外，微笑询问司机。
+对白／声音提示：需要帮忙吗？
+镜头 031  |  01:08–01:10  |  2s  |  司机近景
+画面及动作：司机转头，神情警惕，试图拒绝。
+对白／声音提示：不用，Ruby，没事。
+镜头 032  |  01:10–01:12  |  2s  |  中近景
+画面及动作：Ruby面对车尾方向，神情认真，准备帮忙。
+镜头 033  |  01:12–01:14  |  2s  |  车轮近景
+画面及动作：轮胎与泥地特写，交代车辆受力。
+镜头 034  |  01:14–01:16  |  2s  |  全景·侧面
+画面及动作：Ruby在货车后方用力推车，红靴踩在泥地中。
+镜头 035  |  01:16–01:18  |  2s  |  车内近景
+画面及动作：司机瞪眼大叫，双手靠近方向盘。
+镜头 036  |  01:18–01:20  |  2s  |  中远景
+画面及动作：货车及木质结构发生碰撞，木片和白色羽毛四散。
+镜头 037  |  01:20–01:22  |  2s  |  遮挡特写
+画面及动作：飞散物掠过画面，形成短暂遮挡。
+镜头 038  |  01:22–01:26  |  4s  |  近景至中景
+画面及动作：Ruby身上沾满白色羽毛，闭眼皱眉，随后摊开双手。
+镜头 039  |  01:26–01:28  |  2s  |  空镜·仰视
+画面及动作：红谷仓侧面与树叶间的阳光，过渡到下一场。
+
+第02场｜分手与农场债务
+镜头 040  |  01:28–01:30  |  2s  |  中景·正面
+画面及动作：Billy抱着纸箱站在农场道路上，出现人物姓名卡。
+对白／声音提示：这个小习惯让我……
+镜头 041  |  01:30–01:34  |  4s  |  双人中景
+画面及动作：Ruby面对Billy，Billy将纸箱交给她。
+镜头 042  |  01:34–01:38  |  4s  |  过肩近景
+画面及动作：Billy面对Ruby，神情冷淡而不满。
+对白／声音提示：Ruby，我们结束了。
+镜头 043  |  01:38–01:40  |  2s  |  近景
+画面及动作：Billy靠近、指责Ruby，表情激烈。
+对白／声音提示：我想要一个甜美、正常的女朋友。
+镜头 044  |  01:40–01:42  |  2s  |  反打特写
+画面及动作：Ruby眼眶湿润，难以置信地看向Billy。
+对白／声音提示：而不是一个行走的灾难。
+镜头 045  |  01:42–01:44  |  2s  |  双人远景
+画面及动作：Ruby抱着纸箱与Billy相对站在田野边。
+镜头 046  |  01:44–01:46  |  2s  |  室内空镜
+画面及动作：壁炉火焰、茶几账单，切换至农舍室内。
+镜头 047  |  01:46–01:50  |  4s  |  室内全景
+画面及动作：父母与Ruby围坐在茶几两侧，桌面散布账单，气氛沉重。
+对白／声音提示：Ruby，亲爱的……
+镜头 048  |  01:50–01:52  |  2s  |  道具特写
+画面及动作：堆叠的医疗账单，强调经济压力。
+对白／声音提示：这是这周第三张账单。
+镜头 049  |  01:52–01:54  |  2s  |  Ruby近景
+画面及动作：Ruby低头，手扶后颈，表现愧疚。
+镜头 050  |  01:54–01:56  |  2s  |  母亲近景
+画面及动作：母亲双手交握，表情忧虑。
+对白／声音提示：医药费……
+镜头 051  |  01:56–01:58  |  2s  |  Ruby特写
+画面及动作：Ruby垂眼沉默。
+对白／声音提示：还有你造成的损失……
+镜头 052  |  01:58–02:00  |  2s  |  父母双人中景
+画面及动作：父母坐在账单后，父亲神情严肃。
+对白／声音提示：我们快要失去农场了。
+镜头 053  |  02:00–02:04  |  4s  |  中全景
+画面及动作：Ruby从座位站起，握拳并举手承诺。
+对白／声音提示：我会解决的！为了我们的农场！
+镜头 054  |  02:04–02:08  |  4s  |  侧面中景
+画面及动作：Ruby站在窗边，暖色逆光包围轮廓，决心逐渐坚定。
+对白／声音提示：24岁时，我做了人生中最大的决定。
+
+第03场｜离乡进城与新工作
+镜头 055  |  02:08–02:10  |  2s  |  高机位远景
+画面及动作：秋叶环绕的白色农舍与院落。
+镜头 056  |  02:10–02:12  |  2s  |  逆光全景
+画面及动作：Ruby从明亮的门口走出，带着行李。
+对白／声音提示：我要离开自己的小镇。
+镜头 057  |  02:12–02:14  |  2s  |  中景
+画面及动作：Ruby换浅色上衣与背带裤走向镜头，父母在门口。
+对白／声音提示：去这个国家最大的城市。
+镜头 058  |  02:14–02:18  |  4s  |  父亲近景
+画面及动作：父亲跟在Ruby身后，伸手叮嘱。
+对白／声音提示：Ruby，大城市的生活很贵。
+镜头 059  |  02:18–02:22  |  4s  |  父母双人近景
+画面及动作：父母面对Ruby，认真告诫。
+对白／声音提示：你不能总插手别人的事情！
+镜头 060  |  02:22–02:28  |  6s  |  Ruby中近景
+画面及动作：Ruby笑着承诺，一度手按胸口保证。
+对白／声音提示：不打架，绝对不插手别人的事。
+镜头 061  |  02:28–02:32  |  4s  |  中远景
+画面及动作：父母站在农舍前，挥手送别。
+镜头 062  |  02:32–02:34  |  2s  |  室内远景
+画面及动作：画面转暗，进入高档大理石大厅，Ruby身穿女佣制服。
+镜头 063  |  02:34–02:36  |  2s  |  近景
+画面及动作：Ruby低头微笑，投入清洁工作。
+镜头 064  |  02:36–02:38  |  2s  |  道具特写
+画面及动作：白色拖把在黑色大理石地面移动。
+镜头 065  |  02:38–02:46  |  8s  |  中近景
+画面及动作：Ruby握拖把清洁，笑容轻松，抬眼自言或旁白。
+对白／声音提示：工资不错，工作环境很好，最重要的是没有麻烦！
+
+第04场｜豪华大厅的黑帮危机
+镜头 066  |  02:46–02:50  |  4s  |  中近景
+画面及动作：Ruby听见求饶，笑容消失，惊讶地望向声音来源。
+对白／声音提示：求求您！饶命！
+镜头 067  |  02:50–02:52  |  2s  |  中景
+画面及动作：Ruby抱住拖把，谨慎观察。
+镜头 068  |  02:52–02:54  |  2s  |  侧面中景
+画面及动作：多位身着华丽礼服的女子跪成一排。
+镜头 069  |  02:54–02:56  |  2s  |  大厅远景·过肩
+画面及动作：从Ruby一侧观察大厅，跪地女子与黑衣人形成对峙。
+镜头 070  |  02:56–02:58  |  2s  |  俯拍近景
+画面及动作：蓝色礼服金发女子低头，佩戴蓝宝石色项链。
+镜头 071  |  02:58–03:02  |  4s  |  手部至面部近景
+画面及动作：Ruby抓住大理石墙边，从遮挡处探头偷看。
+镜头 072  |  03:02–03:04  |  2s  |  低机位中景
+画面及动作：Lulu跪坐在地上哭泣，人物姓名卡标注为Leon的女儿。
+镜头 073  |  03:04–03:06  |  2s  |  地面特写
+画面及动作：翻倒的金属装饰家具及散落碎片。
+镜头 074  |  03:06–03:08  |  2s  |  儿童面部特写
+画面及动作：Lulu流泪，神情委屈惊恐。
+镜头 075  |  03:08–03:10  |  2s  |  低机位远景
+画面及动作：地上可见小玩偶、散落物与深色家具，强化异常现场。
+镜头 076  |  03:10–03:12  |  2s  |  低机位特写
+画面及动作：黑衣男子坐着，皮鞋及交叠双腿进入画面。
+镜头 077  |  03:12–03:14  |  2s  |  面部近景
+画面及动作：Leon Grove闭眼坐在椅中，姓名卡标明黑帮首领。
+镜头 078  |  03:14–03:16  |  2s  |  局部近景
+画面及动作：黑衣保镖成排站立，手持武器，营造压迫。
+镜头 079  |  03:16–03:18  |  2s  |  侧面近景
+画面及动作：Leon冷峻地坐着，背后站有保镖。
+镜头 080  |  03:18–03:20  |  2s  |  Ruby近景
+画面及动作：Ruby抱着拖把探头，瞪大眼睛。
+镜头 081  |  03:20–03:22  |  2s  |  大厅远景
+画面及动作：白色礼服女子跪伏在Leon面前，保镖在落地窗前站立。
+镜头 082  |  03:22–03:24  |  2s  |  手部特写
+画面及动作：女子抓住Leon裤腿求饶。
+镜头 083  |  03:24–03:26  |  2s  |  女子近景
+画面及动作：金发女子仰头哭诉。
+对白／声音提示：我发誓再也不会了！
+镜头 084  |  03:26–03:28  |  2s  |  Leon近景
+画面及动作：Leon冷漠地看向下方，不为所动。
+镜头 085  |  03:28–03:30  |  2s  |  中景
+画面及动作：保镖俯身拉住白裙女子，女子惊慌挣扎。
+镜头 086  |  03:30–03:32  |  2s  |  Ruby近景
+画面及动作：Ruby躲在墙边，惊讶张嘴，紧抱拖把。
+镜头 087  |  03:32–03:36  |  4s  |  大厅中远景
+画面及动作：Leon站起面对跪地女子，保镖环列。
+镜头 088  |  03:36–03:38  |  2s  |  手部特写
+画面及动作：保镖递交手枪，Leon伸手接过。
+镜头 089  |  03:38–03:42  |  4s  |  Leon中近景
+画面及动作：Leon持枪对准前方，神情冷峻。
+镜头 090  |  03:42–03:46  |  4s  |  白裙女子特写
+画面及动作：女子惊恐落泪，仰头请求饶命。
+对白／声音提示：不！求求您！别杀我！
+镜头 091  |  03:46–03:48  |  2s  |  Ruby特写
+画面及动作：Ruby眼睛睁大，低声惊呼。
+对白／声音提示：天哪……
+镜头 092  |  03:48–03:50  |  2s  |  手部特写
+画面及动作：Ruby双手用力握紧拖把杆。
+镜头 093  |  03:50–03:54  |  4s  |  近景·正侧面
+画面及动作：Ruby抿嘴犹豫，侧身缩在墙边，努力克制自己。
+镜头 094  |  03:54–03:58  |  4s  |  侧面近景
+画面及动作：Ruby抱拖把反复自我告诫，显得紧张。
+对白／声音提示：不关我的事……我不想死！
+
+第05场｜女佣出手与身份揭晓
+镜头 095  |  03:58–04:02  |  4s  |  道具特写
+画面及动作：手枪局部占据画面，切近强化紧张感。
+镜头 096  |  04:02–04:04  |  2s  |  Ruby近景
+画面及动作：Ruby突然改变表情，像是下定决心。
+镜头 097  |  04:04–04:06  |  2s  |  中全景
+画面及动作：Ruby持拖把从墙边冲出，制服裙摆与卷发随动作摆动。
+镜头 098  |  04:06–04:08  |  2s  |  Leon中景
+画面及动作：Leon持枪站立，目光朝前。
+镜头 099  |  04:08–04:10  |  2s  |  Ruby中景
+画面及动作：Ruby挥动拖把，介入对峙。
+镜头 100  |  04:10–04:12  |  2s  |  局部特写
+画面及动作：拖把与Leon手部附近的枪出现在同一画面，枪脱手。
+镜头 101  |  04:12–04:16  |  4s  |  道具近景
+画面及动作：手枪在空中翻转并落向大理石地面。
+镜头 102  |  04:16–04:18  |  2s  |  保镖双人中景
+画面及动作：两名保镖瞪眼张嘴，惊讶于突发变故。
+镜头 103  |  04:18–04:20  |  2s  |  女子近景
+画面及动作：白裙女子抱臂护住自己，仍然惊恐。
+镜头 104  |  04:20–04:22  |  2s  |  过肩近景
+画面及动作：Ruby抬头瞪着Leon，仍握住拖把。
+镜头 105  |  04:22–04:26  |  4s  |  Leon反打近景
+画面及动作：Leon低头注视Ruby，表情从冷淡转为审视。
+镜头 106  |  04:26–04:28  |  2s  |  插入画面
+画面及动作：上方出现Ruby举巨大南瓜的画面，下方为Leon侧脸，呼应怪力设定。
+镜头 107  |  04:28–04:30  |  2s  |  大厅全景
+画面及动作：Ruby持拖把站在Leon与跪地女子之间，保镖围在四周。
+镜头 108  |  04:30–04:32  |  2s  |  Ruby过肩近景
+画面及动作：Ruby仰头严肃指责Leon。
+对白／声音提示：你不能随便开枪打人！
+镜头 109  |  04:32–04:34  |  2s  |  Leon近景
+画面及动作：Leon盯着Ruby，嘴角略有变化。
+镜头 110  |  04:34–04:36  |  2s  |  双人中景
+画面及动作：Ruby横握拖把与Leon面对面，女子仍在地上。
+镜头 111  |  04:36–04:38  |  2s  |  保镖中近景
+画面及动作：短发保镖上前，表情严厉。
+镜头 112  |  04:38–04:42  |  4s  |  Ruby近景
+画面及动作：Ruby仍抬头对峙，画面承接保镖解释。
+对白／声音提示：这些女人为了……她们试图杀害他的女儿和狗！
+镜头 113  |  04:42–04:44  |  2s  |  保镖特写
+画面及动作：短发保镖愤怒说明事情原委。
+对白／声音提示：她们试图杀害他的女儿和狗！
+镜头 114  |  04:44–04:46  |  2s  |  白裙女子近景
+画面及动作：女子低下头，神色不安。
+镜头 115  |  04:46–04:48  |  2s  |  Ruby近景
+画面及动作：Ruby张嘴反驳，仍坚持自己的立场。
+对白／声音提示：即使是真的……
+镜头 116  |  04:48–04:50  |  2s  |  Leon反打近景
+画面及动作：Leon沉默听着Ruby的反驳。
+对白／声音提示：你也应该报警！
+镜头 117  |  04:50–04:52  |  2s  |  保镖中景
+画面及动作：黑衣保镖举枪，紧张局势升级。
+镜头 118  |  04:52–04:54  |  2s  |  手部特写
+画面及动作：Ruby紧握木质拖把杆，指节受力。
+镜头 119  |  04:54–04:56  |  2s  |  Leon近景
+画面及动作：Leon低头逼视Ruby，开口回应。
+对白／声音提示：既然你这么想当英雄……
+镜头 120  |  04:56–04:58  |  2s  |  双人中景
+画面及动作：Ruby抬头望Leon，背景保镖持枪。
+对白／声音提示：我想你也准备好面对……
+镜头 121  |  04:58–05:00  |  2s  |  Leon近景
+画面及动作：Leon继续俯视Ruby，神情严肃。
+镜头 122  |  05:00–05:02  |  2s  |  Ruby近景
+画面及动作：Ruby神情紧张，急忙阻止。
+对白／声音提示：嘿！别做傻事！
+镜头 123  |  05:02–05:04  |  2s  |  Leon反打近景
+画面及动作：Leon冷静注视她，形成情绪反差。
+镜头 124  |  05:04–05:06  |  2s  |  Ruby近景
+画面及动作：Ruby大声强调法律，试图说服对方。
+对白／声音提示：这里是美国！我们有法律！
+镜头 125  |  05:06–05:10  |  4s  |  白裙女子近景
+画面及动作：女子急切提醒Ruby，神情难以置信。
+对白／声音提示：你疯了吗？你知道他是谁吗？
+镜头 126  |  05:10–05:12  |  2s  |  Leon近景
+画面及动作：Leon的冷峻脸部承接女子的话。
+对白／声音提示：他是Leon Grove！
+镜头 127  |  05:12–05:14  |  2s  |  Ruby近景
+画面及动作：Ruby听到身份后神色变化。
+对白／声音提示：最有权势的黑帮首领！
+镜头 128  |  05:14–05:15.264  |  1.264s  |  蓝裙女子近景
+画面及动作：蓝裙女子仰头警告Ruby，原片在冲突中结束。
+对白／声音提示：在这座城市，他的话就是法律！
+3e:I[2881,[],"IconMark"]
+1d:["$","section",null,{"className":"mt-6 flex flex-col gap-4","aria-labelledby":"project-scripts","children":[["$","h2",null,{"id":"project-scripts","className":"font-display text-xl font-bold tracking-tight","children":"分镜头脚本"}],[["$","details","storyboards/village-godmother-1.txt",{"className":"group rounded-3xl border border-white/60 bg-white/40 backdrop-blur-xl","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-center justify-between gap-3 rounded-3xl px-4 py-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#6b38d4] sm:px-6 sm:py-5 [&::-webkit-details-marker]:hidden","children":[["$","span",null,{"className":"flex flex-wrap items-baseline gap-x-3 gap-y-1","children":[["$","span",null,{"className":"font-display text-xl font-bold tracking-tight","children":"海外 1 分镜头脚本"}],["$","span",null,{"className":"text-[11px] tracking-widest text-brand-slateViolet","children":"128 个镜头"}]]}],["$","svg",null,{"aria-hidden":"true","className":"size-4 shrink-0 rotate-90 text-brand-slateViolet group-open:-rotate-90","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m9 5 7 7-7 7"}]}]]}],["$","div",null,{"className":"mx-4 border-t border-white/50 pb-4 pt-4 sm:mx-6 sm:pb-6","children":[["$","a",null,{"href":"/storyboards/乡下丫头变黑帮教母1-分镜头脚本.docx","download":"乡下丫头变黑帮教母1-分镜头脚本.docx","className":"mb-4 inline-flex rounded-full bg-white/70 px-4 py-2 text-xs font-semibold text-brand-deep hover:bg-white","children":"下载原始 Word 分镜稿"}],["$","div",null,{"className":"whitespace-pre-wrap break-words text-sm leading-relaxed text-brand-deep","children":"$2c"}]]}]]}],"$L2d"],"$undefined"]}]
+1e:["$","nav",null,{"className":"mt-8 flex flex-col items-center gap-2 rounded-3xl border border-white/60 bg-white/40 p-2 backdrop-blur-md sm:flex-row sm:justify-between sm:rounded-full","children":[["$","$L1a",null,{"href":"/works/category/aigc-film","className":"inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-white/70 px-4 py-2 text-base font-semibold transition hover:bg-white sm:w-auto","children":[["$","svg",null,{"aria-hidden":"true","className":"size-6 shrink-0","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m15 19-7-7 7-7"}]}],"返回分类"]}],["$","$L1a",null,{"href":"/works/drama-hidden-fighting-skills","className":"inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-white/70 px-4 py-2 text-xs font-medium transition hover:bg-white sm:w-auto","children":["上一个作品：","上班后，我的武力值藏不住了"]}],["$","$L1a",null,{"href":"/works/tvc-anmuxi","className":"inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-white/70 px-4 py-2 text-xs font-medium transition hover:bg-white sm:w-auto","children":["下一个作品：","安慕希「整颗蓝莓」"]}]]}]
+1f:["$","figure","9",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:10","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+20:["$","figure","10",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:11","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+21:["$","figure","11",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:12","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+22:["$","figure","12",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:13","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+23:["$","figure","13",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:14","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+24:["$","figure","14",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:15","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+25:["$","figure","15",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:16","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+26:["$","figure","16",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:17","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+27:["$","figure","17",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:18","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+28:["$","figure","18",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:19","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+29:["$","figure","19",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:20","loading":"lazy","className":"block w-full","style":{"aspectRatio":"0.6697","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+2a:["$","details","scenes1",{"className":"group rounded-3xl border border-white/60 bg-white/40 backdrop-blur-xl","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-center justify-between gap-3 rounded-3xl px-4 py-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#6b38d4] sm:px-6 sm:py-5 [&::-webkit-details-marker]:hidden","children":[["$","span",null,{"className":"flex flex-wrap items-baseline gap-x-3 gap-y-1","children":[["$","span",null,{"className":"font-display text-xl font-bold tracking-tight","children":"场景资产"}],"$undefined"]}],["$","svg",null,{"aria-hidden":"true","className":"size-4 shrink-0 rotate-90 text-brand-slateViolet group-open:-rotate-90","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m9 5 7 7-7 7"}]}]]}],["$","div",null,{"className":"mx-4 border-t border-white/50 pb-4 pt-4 sm:mx-6 sm:pb-6","children":[["$","p",null,{"className":"text-sm leading-relaxed text-brand-slateViolet","children":"场景资产 7 个空间，每个空间收录 45° 侧视与垂直俯视两个视角。"}],"$undefined",["$","div",null,{"className":"mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2","children":[["$","figure","0",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:21","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","1",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:22","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","2",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:23","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","3",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:24","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","4",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:25","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","5",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:26","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","6",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:27","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","7",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:28","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","8",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:29","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","9",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:30","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],"$L2e","$L2f","$L30","$L31"]}]]}]]}]
+2b:["$","details","props2",{"className":"group rounded-3xl border border-white/60 bg-white/40 backdrop-blur-xl","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-center justify-between gap-3 rounded-3xl px-4 py-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#6b38d4] sm:px-6 sm:py-5 [&::-webkit-details-marker]:hidden","children":[["$","span",null,{"className":"flex flex-wrap items-baseline gap-x-3 gap-y-1","children":[["$","span",null,{"className":"font-display text-xl font-bold tracking-tight","children":"道具资产"}],"$undefined"]}],["$","svg",null,{"aria-hidden":"true","className":"size-4 shrink-0 rotate-90 text-brand-slateViolet group-open:-rotate-90","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m9 5 7 7-7 7"}]}]]}],["$","div",null,{"className":"mx-4 border-t border-white/50 pb-4 pt-4 sm:mx-6 sm:pb-6","children":[["$","p",null,{"className":"text-sm leading-relaxed text-brand-slateViolet","children":"道具资产 21 件，均为六宫格多视图。"}],"$undefined",["$","div",null,{"className":"mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2","children":[["$","figure","0",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:35","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","1",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:36","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","2",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:37","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","3",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:38","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","4",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:39","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","5",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:40","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","6",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:41","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","7",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:42","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","8",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:43","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],["$","figure","9",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:44","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}],"$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c"]}]]}]]}]
+3d:T382f,《乡下丫头变黑帮教母2》分镜头脚本
+
+第01场｜大厅对峙与身份揭晓
+镜头 001  |  00:00.0–00:04.2  |  4.2秒  |  近景／过肩
+画面及动作：黑场后切入大厅，Ruby仰视黑衣男人，身后金发女子跪伏。
+对白／声音提示：你不能随便开枪杀人！
+镜头 002  |  00:04.2–00:06.3  |  2.1秒  |  中全景／侧面
+画面及动作：Ruby双手横持拖把杆挡在男人身前，保镖在后方，金发女子低伏。
+对白／声音提示：嘿！
+镜头 003  |  00:06.3–00:08.4  |  2.1秒  |  近景／反打
+画面及动作：Leon黑色西装与大衣，冷眼俯视Ruby。
+对白／声音提示：你根本不知道自己在做什么。
+镜头 004  |  00:08.4–00:10.5  |  2.1秒  |  近景／过肩
+画面及动作：Ruby侧头聆听，仍挡在前方。
+对白／声音提示：这些女人为了成为……（字幕片段）
+镜头 005  |  00:10.5–00:12.6  |  2.1秒  |  近景／反打
+画面及动作：Leon面色严肃，Ruby卷发占右前景。
+对白／声音提示：她们企图杀害他的女儿和狗！
+镜头 006  |  00:12.6–00:14.7  |  2.1秒  |  近景／正面
+画面及动作：短发保镖怒目，身体前倾，强调指控。
+对白／声音提示：延续上句。
+镜头 007  |  00:14.7–00:16.8  |  2.1秒  |  近景／正面
+画面及动作：金发礼服女子抬眼，表情紧张，胸前饰有亮片。
+对白／声音提示：延续指控字幕。
+镜头 008  |  00:16.8–00:18.9  |  2.1秒  |  近景／过肩
+画面及动作：Ruby抿嘴，直视Leon，神情固执。
+镜头 009  |  00:18.9–00:21.0  |  2.1秒  |  近景／反打
+画面及动作：Leon垂眼，保持冷峻。
+对白／声音提示：你应该报警！
+镜头 010  |  00:21.0–00:23.1  |  2.1秒  |  中景／正面
+画面及动作：三名黑衣保镖举枪，构成威胁性的群像。
+镜头 011  |  00:23.1–00:25.2  |  2.1秒  |  特写／插入
+画面及动作：Ruby双手紧握木质拖把杆。
+镜头 012  |  00:25.2–00:27.3  |  2.1秒  |  近景／反打
+画面及动作：Leon低头对Ruby说话，语气威胁由字幕体现。
+对白／声音提示：既然你这么想当英雄……
+镜头 013  |  00:27.3–00:29.4  |  2.1秒  |  中景／侧面
+画面及动作：两人隔拖把对峙，前后景均出现持枪保镖。
+对白／声音提示：我想你已经准备好面对……
+镜头 014  |  00:29.4–00:31.5  |  2.1秒  |  近景／反打
+画面及动作：Leon俯视，神情凌厉。
+对白／声音提示：后果。
+镜头 015  |  00:31.5–00:33.6  |  2.1秒  |  近景／过肩
+画面及动作：Ruby睁大眼睛急忙劝阻。
+对白／声音提示：嘿！别做傻事！
+镜头 016  |  00:33.6–00:35.7  |  2.1秒  |  近景／反打
+画面及动作：Leon面无表情，听Ruby继续争辩。
+对白／声音提示：这里是美国！我们有法律！
+镜头 017  |  00:35.7–00:37.8  |  2.1秒  |  近景
+画面及动作：金发女子低头，随即抬脸，惊恐加深。
+镜头 018  |  00:37.8–00:42.0  |  4.2秒  |  近景／正面
+画面及动作：金发女子急切喊话，眉眼紧绷。
+对白／声音提示：你疯了吗？你知道他是谁吗？
+镜头 019  |  00:42.0–00:44.1  |  2.1秒  |  近景／反打
+画面及动作：Leon垂眸，身份揭晓。
+对白／声音提示：他是Leon Grove！
+镜头 020  |  00:44.1–00:46.2  |  2.1秒  |  近景／过肩
+画面及动作：Ruby愣住，身后女子仍跪着。
+对白／声音提示：最有势力的黑帮老大！
+镜头 021  |  00:46.2–00:48.3  |  2.1秒  |  近景／反打
+画面及动作：Leon抬眼，神情淡定。
+对白／声音提示：在这座城市，他的话就是法律！
+镜头 022  |  00:48.3–00:50.4  |  2.1秒  |  特写／浅景深
+画面及动作：枪口占画面中心，持枪人面部虚化。
+镜头 023  |  00:50.4–00:52.5  |  2.1秒  |  中近景
+画面及动作：Ruby惊愕仰头，拖把斜入画面。
+对白／声音提示：黑帮老大？
+镜头 024  |  00:52.5–00:54.6  |  2.1秒  |  特写
+画面及动作：手紧握拖把，白色拖布垂落。
+对白／声音提示：糟了。
+镜头 025  |  00:54.6–00:56.7  |  2.1秒  |  近景
+画面及动作：Ruby目光游移，努力思索，画面边缘有枪。
+对白／声音提示：好吧，Ruby，想想办法……
+镜头 026  |  00:56.7–00:58.8  |  2.1秒  |  近景／反打
+画面及动作：Leon低头观察Ruby。
+镜头 027  |  00:58.8–01:00.9  |  2.1秒  |  中全景／侧面
+画面及动作：两人仍在落地窗前对峙，Ruby开始转移注意。
+
+第02场｜怪力救狗
+镜头 028  |  01:00.9–01:05.1  |  4.2秒  |  中全景／低位
+画面及动作：黑色三角钢琴倾倒，格纹裙小女孩趴在地面，周围散落金色碎物。
+镜头 029  |  01:05.1–01:07.2  |  2.1秒  |  近景
+画面及动作：Ruby转头看向钢琴方向，神情转为关切。
+镜头 030  |  01:07.2–01:11.4  |  4.2秒  |  中近景
+画面及动作：短发保镖举枪喝止Ruby，随后继续警告。
+对白／声音提示：嘿！你想去哪儿？
+镜头 031  |  01:11.4–01:13.5  |  2.1秒  |  近景
+画面及动作：保镖表情严厉，Ruby卷发在前景。
+对白／声音提示：退后！
+镜头 032  |  01:13.5–01:15.6  |  2.1秒  |  中近景
+画面及动作：Leon站在大厅内注视事态发展。
+镜头 033  |  01:15.6–01:17.7  |  2.1秒  |  中景／背面
+画面及动作：Ruby背对镜头向钢琴方向走，旁侧仍有枪指向她。
+镜头 034  |  01:17.7–01:19.8  |  2.1秒  |  中全景／低机位
+画面及动作：Ruby站到钢琴边，小女孩蹲在近旁。
+镜头 035  |  01:19.8–01:21.9  |  2.1秒  |  特写／低位
+画面及动作：Ruby伸手抓住钢琴金色边缘。
+镜头 036  |  01:21.9–01:24.0  |  2.1秒  |  全景／低机位
+画面及动作：Ruby弯腿发力抬起沉重钢琴，地面扬起尘屑，小女孩在侧。
+镜头 037  |  01:24.0–01:26.1  |  2.1秒  |  大特写
+画面及动作：小女孩仰头张嘴，眼中含泪，露出惊讶。
+镜头 038  |  01:26.1–01:28.2  |  2.1秒  |  近景
+画面及动作：金发保镖举枪却惊得张大嘴。
+镜头 039  |  01:28.2–01:30.3  |  2.1秒  |  中近景／仰拍
+画面及动作：Ruby双臂撑住钢琴，向下查看。
+镜头 040  |  01:30.3–01:32.4  |  2.1秒  |  低位近景
+画面及动作：金色小狗从钢琴附近的碎物中爬出。
+镜头 041  |  01:32.4–01:34.5  |  2.1秒  |  低位特写
+画面及动作：小狗走到Ruby的白袜、黑鞋旁。
+镜头 042  |  01:34.5–01:36.6  |  2.1秒  |  中全景／侧面
+画面及动作：Ruby仍托住钢琴，展示异常力量。
+镜头 043  |  01:36.6–01:38.7  |  2.1秒  |  近景
+画面及动作：小女孩仰望Ruby，表情由惊恐转为期待。
+镜头 044  |  01:38.7–01:42.9  |  4.2秒  |  中景
+画面及动作：Ruby蹲下抱起小狗，查看它的身体。
+镜头 045  |  01:42.9–01:45.0  |  2.1秒  |  特写
+画面及动作：小狗前爪可见伤处，Ruby抓住白色布料。
+镜头 046  |  01:45.0–01:51.3  |  6.3秒  |  近景
+画面及动作：Ruby低头用白布包扎小狗前爪，小狗安静伏在怀里。
+镜头 047  |  01:51.3–01:53.4  |  2.1秒  |  近景
+画面及动作：包扎完成，Ruby温柔低头安抚小狗。
+对白／声音提示：好了，小家伙！
+镜头 048  |  01:53.4–01:55.5  |  2.1秒  |  中近景
+画面及动作：Ruby笑着托起小狗，准备交还女孩。
+镜头 049  |  01:55.5–01:57.6  |  2.1秒  |  中近景
+画面及动作：Ruby把小狗递给女孩，女孩双臂接过。
+镜头 050  |  01:57.6–01:59.7  |  2.1秒  |  近景
+画面及动作：女孩抱紧小狗，低头亲近它，露出笑意。
+
+第03场｜Lulu的变化与婚姻条件
+镜头 051  |  01:59.7–02:01.8  |  2.1秒  |  大特写
+画面及动作：Leon眼睛睁大，惊讶于女儿的反应。
+对白／声音提示：Lulu……笑了？
+镜头 052  |  02:01.8–02:03.9  |  2.1秒  |  全景
+画面及动作：Ruby与抱狗的Lulu并肩走在大厅，钢琴与落地窗在后方。
+镜头 053  |  02:03.9–02:06.0  |  2.1秒  |  中近景
+画面及动作：Leon注视两人，神色有所变化。
+镜头 054  |  02:06.0–02:08.1  |  2.1秒  |  中近景／低位
+画面及动作：Lulu抱着小狗仰望Ruby，亲近她。
+对白／声音提示：Lulu已经很多年没有对任何人敞开心扉了。
+镜头 055  |  02:08.1–02:10.2  |  2.1秒  |  中景
+画面及动作：Leon抬起手掌，示意保镖停止。
+镜头 056  |  02:10.2–02:12.3  |  2.1秒  |  中景
+画面及动作：保镖群降低手中枪械，现场紧张感缓解。
+镜头 057  |  02:12.3–02:14.4  |  2.1秒  |  中近景
+画面及动作：Ruby低头看Lulu，白围裙出现破损。
+对白／声音提示：怎么了？
+镜头 058  |  02:14.4–02:16.5  |  2.1秒  |  中近景
+画面及动作：Ruby注意到被撕破的围裙，女孩在前景。
+镜头 059  |  02:16.5–02:18.6  |  2.1秒  |  中近景
+画面及动作：Ruby轻松笑着安慰女孩，不在意围裙破损。
+对白／声音提示：我还有好多呢！
+镜头 060  |  02:18.6–02:20.7  |  2.1秒  |  近景
+画面及动作：Lulu抱狗抬头微笑。
+镜头 061  |  02:20.7–02:22.8  |  2.1秒  |  近景
+画面及动作：Ruby目光向上，思考自身处境。
+对白／声音提示：我救了他女儿的小狗。
+镜头 062  |  02:22.8–02:24.9  |  2.1秒  |  近景
+画面及动作：Ruby闭眼片刻，似乎松了口气。
+对白／声音提示：现在应该没事了吧？
+镜头 063  |  02:24.9–02:27.0  |  2.1秒  |  中全景／侧背面
+画面及动作：Ruby转身，Leon在前景，保镖和钢琴仍在后方。
+镜头 064  |  02:27.0–02:29.1  |  2.1秒  |  中景
+画面及动作：Ruby面对Leon，Lulu抱狗站在她身后。
+对白／声音提示：呃……你看。
+镜头 065  |  02:29.1–02:31.2  |  2.1秒  |  大特写
+画面及动作：Ruby突然睁大双眼，嘴唇张开。
+镜头 066  |  02:31.2–02:33.3  |  2.1秒  |  近景
+画面及动作：Lulu抱狗微笑，小狗凑近她的脸。
+镜头 067  |  02:33.3–02:35.4  |  2.1秒  |  近景／反打
+画面及动作：Leon平静提出婚姻条件。
+对白／声音提示：嫁给我，做我女儿的继母。
+镜头 068  |  02:35.4–02:37.5  |  2.1秒  |  近景／反打
+画面及动作：Ruby张嘴愣住，难以置信。
+镜头 069  |  02:37.5–02:39.6  |  2.1秒  |  近景
+画面及动作：Leon继续说明报酬。
+对白／声音提示：报酬是五百万美元。
+镜头 070  |  02:39.6–02:41.7  |  2.1秒  |  近景
+画面及动作：Ruby仍然震惊，视线固定在Leon身上。
+镜头 071  |  02:41.7–02:43.8  |  2.1秒  |  叠化式组合画面
+画面及动作：Leon与先前受威胁的Ruby画面组合，形成段落转场。
+
+第04场｜卧室视频通话
+镜头 072  |  02:43.8–02:45.9  |  2.1秒  |  大全景／室内
+画面及动作：切入明亮卧室，床铺前景，Ruby换牛仔背带裤坐窗边，面前有手机支架。
+镜头 073  |  02:45.9–02:48.0  |  2.1秒  |  近景
+画面及动作：Ruby兴奋地向手机报喜。
+对白／声音提示：妈妈！爸爸！我找到新工作了！
+镜头 074  |  02:48.0–02:50.1  |  2.1秒  |  手机屏幕特写
+画面及动作：父母坐在乡村风格室内，通过视频通话看她。
+对白／声音提示：而且薪水高得难以置信！
+镜头 075  |  02:50.1–02:52.2  |  2.1秒  |  手机屏幕特写
+画面及动作：父母露出喜色，询问工作内容。
+对白／声音提示：真的吗？什么工作？
+镜头 076  |  02:52.2–02:54.3  |  2.1秒  |  大特写
+画面及动作：Ruby笑着开口，差点说漏嘴。
+对白／声音提示：其实我要嫁给一个……
+镜头 077  |  02:54.3–02:56.4  |  2.1秒  |  大特写
+画面及动作：Ruby猛然捂住嘴，瞪大眼睛。
+镜头 078  |  02:56.4–02:58.5  |  2.1秒  |  手机屏幕特写
+画面及动作：母亲惊讶张嘴，父亲疑惑。
+对白／声音提示：Ruby，你在说什么？
+镜头 079  |  02:58.5–03:00.6  |  2.1秒  |  中近景
+画面及动作：Ruby改口，笑着解释。
+对白／声音提示：我是说……被雇用了！
+镜头 080  |  03:00.6–03:02.7  |  2.1秒  |  插入特写
+画面及动作：Ruby手持印有文字的纸张，旁边是打开的棕色行李箱和衣物。
+对白／声音提示：我被一个有钱人家雇用了！
+镜头 081  |  03:02.7–03:04.8  |  2.1秒  |  近景
+画面及动作：Ruby面对手机继续说明。
+镜头 082  |  03:04.8–03:06.9  |  2.1秒  |  近景
+画面及动作：Ruby认真解释工作对象。
+对白／声音提示：照顾他们的小女儿。
+镜头 083  |  03:06.9–03:09.0  |  2.1秒  |  手机屏幕特写
+画面及动作：父母听着Ruby说明条件，表情逐渐严肃。
+对白／声音提示：如果我能让她重新开口说话……
+镜头 084  |  03:09.0–03:11.1  |  2.1秒  |  中近景
+画面及动作：Ruby兴奋强调报酬。
+对白／声音提示：他们就会付我五百万美元！
+镜头 085  |  03:11.1–03:13.2  |  2.1秒  |  手机屏幕特写
+画面及动作：父母惊愕，父亲向前探身。
+对白／声音提示：五百万美元？
+镜头 086  |  03:13.2–03:15.3  |  2.1秒  |  近景
+画面及动作：Ruby笑容收敛，听父母质疑。
+对白／声音提示：亲爱的，你确定这不是……（字幕未完整捕捉）
+镜头 087  |  03:15.3–03:17.4  |  2.1秒  |  中全景
+画面及动作：Ruby坐窗边，手机竖立在支架上，行李箱位于前方。
+镜头 088  |  03:17.4–03:19.5  |  2.1秒  |  中景
+画面及动作：Ruby身体前倾，摊手解释。
+对白／声音提示：一切都完全合法！
+镜头 089  |  03:19.5–03:21.6  |  2.1秒  |  手机屏幕特写
+画面及动作：父母仍担心，叮嘱女儿。
+对白／声音提示：你会远离麻烦的，对吧？
+镜头 090  |  03:21.6–03:23.7  |  2.1秒  |  中景
+画面及动作：Ruby坐直，微笑承诺。
+对白／声音提示：我保证！
+镜头 091  |  03:23.7–03:25.6  |  1.9秒  |  中景
+画面及动作：Ruby表情变化，手撑向身侧，身体开始移动，画面结束。
+2d:["$","details","storyboards/village-godmother-2.txt",{"className":"group rounded-3xl border border-white/60 bg-white/40 backdrop-blur-xl","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-center justify-between gap-3 rounded-3xl px-4 py-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#6b38d4] sm:px-6 sm:py-5 [&::-webkit-details-marker]:hidden","children":[["$","span",null,{"className":"flex flex-wrap items-baseline gap-x-3 gap-y-1","children":[["$","span",null,{"className":"font-display text-xl font-bold tracking-tight","children":"海外 2 分镜头脚本"}],["$","span",null,{"className":"text-[11px] tracking-widest text-brand-slateViolet","children":"91 个镜头"}]]}],["$","svg",null,{"aria-hidden":"true","className":"size-4 shrink-0 rotate-90 text-brand-slateViolet group-open:-rotate-90","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m9 5 7 7-7 7"}]}]]}],["$","div",null,{"className":"mx-4 border-t border-white/50 pb-4 pt-4 sm:mx-6 sm:pb-6","children":[["$","a",null,{"href":"/storyboards/乡下丫头变黑帮教母2-分镜头脚本.docx","download":"乡下丫头变黑帮教母2-分镜头脚本.docx","className":"mb-4 inline-flex rounded-full bg-white/70 px-4 py-2 text-xs font-semibold text-brand-deep hover:bg-white","children":"下载原始 Word 分镜稿"}],["$","div",null,{"className":"whitespace-pre-wrap break-words text-sm leading-relaxed text-brand-deep","children":"$3d"}]]}]]}]
+2e:["$","figure","10",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:31","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+2f:["$","figure","11",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:32","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+30:["$","figure","12",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:33","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+31:["$","figure","13",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:34","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+32:["$","figure","10",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:45","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+33:["$","figure","11",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:46","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+34:["$","figure","12",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:47","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+35:["$","figure","13",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:48","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+36:["$","figure","14",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:49","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+37:["$","figure","15",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:50","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+38:["$","figure","16",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:51","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+39:["$","figure","17",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:52","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+3a:["$","figure","18",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:53","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+3b:["$","figure","19",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:54","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+3c:["$","figure","20",{"className":"overflow-hidden rounded-2xl bg-white/40 shadow-[0_16px_40px_-12px_rgba(147,122,196,0.2)] border border-white/60","children":["$","$L1b",null,{"media":"$8:1:props:media:55","loading":"lazy","className":"block w-full","style":{"aspectRatio":"1.5000","objectFit":"cover","backgroundColor":"$undefined"}}]}]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+b:null
+11:[["$","title","0",{"children":"Nayara Portfolio"}],["$","meta","1",{"name":"description","content":"NAYARA · AIGC 综合视觉创意师 · 4 年视觉设计与创意实践"}],["$","link","2",{"rel":"icon","href":"/icon.png?29de7f964316fbff","type":"image/png","sizes":"64x64"}],["$","$L3e","3",{}]]
